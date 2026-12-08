@@ -3,6 +3,7 @@ import '@screenly/edge-apps/components'
 import {
   getSettingWithDefault,
   setupErrorHandling,
+  setupSentry,
   setupTheme,
   signalReady,
 } from '@screenly/edge-apps'
@@ -11,6 +12,7 @@ import { refresh } from './dashboard'
 import { DEFAULT_REFRESH_INTERVAL_SECONDS } from './constants'
 
 document.addEventListener('DOMContentLoaded', async () => {
+  setupSentry('puzzel-dashboard-app')
   setupErrorHandling()
   setupTheme()
 
